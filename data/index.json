@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T15:19:00+08:00",
+  "updated_at": "2026-12-29T23:20:24+08:00",
   "verified_at": "2026-12-29",
   "summary": "收录城市更新、征收补偿与老旧小区改造相关文件。核验日期和效力状态详见各条记录。",
   "items": [
@@ -126,7 +126,9 @@
       "effective_at": null,
       "summary": "部署海南新型城镇化建设，涉及棚户区、城中村、旧住宅小区综合整治和城市基础设施完善等内容。",
       "source_url": "https://en.hainan.gov.cn/hainan/62531/201703/579c7c6e775040ff839d86c7be57b443.shtml",
-      "verified_at": "2026-08-29"
+      "verified_at": "2026-08-29",
+      "status_note": "已核对海南省政府公开页面，但尚未完成规范性文件现行有效性专项复核。 2026-12-29晚间复核，现存官方原文链接返回HTTP 403，未能重新取得正文；暂未确认替代原文及现行效力，继续review。",
+      "last_checked_at": "2026-12-29T23:20:24+08:00"
     },
     {
       "id": "hainan-urban-renewal-demo-2024",
